@@ -1,0 +1,37 @@
+[package]
+edition = "2024"
+name = "ord-bitcoincore-rpc"
+version = "0.17.2"
+authors = [
+    "Steven Roose <steven@stevenroose.org>",
+    "Jean Pierre Dudey <jeandudey@hotmail.com>",
+    "Dawid Ciężarkiewicz <dpc@dpc.pw>",
+]
+description = "RPC client library for the Bitcoin Core JSON-RPC API."
+homepage = "https://github.com/alexgo-io/ord-bitcoincore-rpc"
+readme = "README.md"
+keywords = ["crypto", "bitcoin", "bitcoin-core", "rpc"]
+license = "CC0-1.0"
+repository = "https://github.com/alexgo-io/ord-bitcoincore-rpc"
+
+[lib]
+name = "bitcoincore_rpc"
+path = "src/lib.rs"
+
+[dependencies.bitcoin-private]
+version = "0.1.0"
+
+[dependencies.jsonrpc]
+version = "0.14.0"
+
+[dependencies.log]
+version = "0.4.5"
+
+[dependencies.ord-bitcoincore-rpc-json]
+version = "0.17.1"
+
+[dependencies.serde]
+version = "1"
+
+[dependencies.serde_json]
+version = "1"
